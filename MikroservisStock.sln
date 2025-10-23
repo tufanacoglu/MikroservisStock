@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApiGateWay", "ApiGateWay", "{898E7D96-D30E-4E68-A890-C8845E8E9B3B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontends", "Frontends", "{F1A2B22D-B5F5-4C62-A8E0-BBA9FAA9C156}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IdentityServer", "IdentityServer", "{9503F885-9260-45D2-9053-DB3AB93D4C5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MikroservisStock.Catalog", "Services\MikroservisStock.Catalog\MikroservisStock.Catalog.csproj", "{712B99A8-6ECF-497D-8766-021B2E720DA1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{712B99A8-6ECF-497D-8766-021B2E720DA1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {71A598EB-38FC-4E17-AD6D-1080756DA3CE}
+	EndGlobalSection
+EndGlobal

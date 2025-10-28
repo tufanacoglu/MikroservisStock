@@ -13,6 +13,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IdentityServer", "IdentityS
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MikroservisStock.Catalog", "Services\MikroservisStock.Catalog\MikroservisStock.Catalog.csproj", "{712B99A8-6ECF-497D-8766-021B2E720DA1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MikroservisStock.Discount", "Services\MikroservisStock.Discount\MikroservisStock.Discount.csproj", "{CF0A40C2-C730-483B-8462-27B05B1077B3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,12 +25,17 @@ Global
 		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{712B99A8-6ECF-497D-8766-021B2E720DA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF0A40C2-C730-483B-8462-27B05B1077B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF0A40C2-C730-483B-8462-27B05B1077B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF0A40C2-C730-483B-8462-27B05B1077B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF0A40C2-C730-483B-8462-27B05B1077B3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{712B99A8-6ECF-497D-8766-021B2E720DA1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CF0A40C2-C730-483B-8462-27B05B1077B3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {71A598EB-38FC-4E17-AD6D-1080756DA3CE}
